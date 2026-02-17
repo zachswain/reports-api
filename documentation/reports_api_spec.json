@@ -1,0 +1,204 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "NGA Reports API",
+    "description": "Mock REST API simulating an external NGA intelligence reports system.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:3001",
+      "description": "Local development server"
+    }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Health check",
+        "operationId": "getHealth",
+        "responses": {
+          "200": {
+            "description": "Service is healthy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "string",
+                      "example": "ok"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/reports": {
+      "get": {
+        "summary": "List all reports",
+        "operationId": "listReports",
+        "parameters": [
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "description": "Filter by report type",
+            "schema": {
+              "type": "string",
+              "enum": ["assessment", "briefing", "summary", "alert"]
+            }
+          },
+          {
+            "name": "region",
+            "in": "query",
+            "required": false,
+            "description": "Filter by region",
+            "schema": {
+              "type": "string",
+              "enum": ["Indo-Pacific", "Europe", "Middle East", "Africa", "Americas"]
+            }
+          },
+          {
+            "name": "search",
+            "in": "query",
+            "required": false,
+            "description": "Search title and report_text",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of reports",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": true
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Report"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/reports/{id}": {
+      "get": {
+        "summary": "Get a single report by ID",
+        "operationId": "getReportById",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "Report UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Report found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": true
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/Report"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Report not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": false
+                    },
+                    "error": {
+                      "type": "string",
+                      "example": "Report not found"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Report": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "example": "a1b2c3d4-1111-4000-a000-000000000001"
+          },
+          "title": {
+            "type": "string",
+            "example": "Maritime Activity Assessment — South China Sea"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["assessment", "briefing", "summary", "alert"]
+          },
+          "classification": {
+            "type": "string",
+            "example": "UNCLASSIFIED"
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date-time",
+            "example": "2026-01-15T08:00:00Z"
+          },
+          "author_org": {
+            "type": "string",
+            "example": "NGA Office of Geospatial Intelligence"
+          },
+          "report_text": {
+            "type": "string",
+            "example": "Satellite imagery analysis indicates increased commercial shipping traffic."
+          },
+          "region": {
+            "type": "string",
+            "enum": ["Indo-Pacific", "Europe", "Middle East", "Africa", "Americas"]
+          }
+        },
+        "required": ["id", "title", "type", "classification", "published_at", "author_org", "report_text", "region"]
+      }
+    }
+  }
+}

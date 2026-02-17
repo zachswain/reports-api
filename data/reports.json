@@ -1,0 +1,182 @@
+[
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000001",
+    "title": "Maritime Activity Assessment — South China Sea",
+    "type": "assessment",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-01-15T08:00:00Z",
+    "author_org": "NGA Office of Geospatial Intelligence",
+    "report_text": "Satellite imagery analysis indicates increased commercial shipping traffic through the Spratly Islands corridor. No anomalous military vessel movements were detected during the review period. Routine fishing fleet patterns remain consistent with seasonal norms.",
+    "region": "Indo-Pacific"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000002",
+    "title": "Infrastructure Development Briefing — Eastern Europe",
+    "type": "briefing",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-01-18T14:30:00Z",
+    "author_org": "NGA Source Operations Division",
+    "report_text": "Recent geospatial analysis reveals ongoing construction of transportation infrastructure in the border regions of Eastern Europe. Road network expansion appears consistent with publicly announced civilian development programs. No indicators of dual-use capability were identified.",
+    "region": "Europe"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000003",
+    "title": "Humanitarian Situation Summary — Horn of Africa",
+    "type": "summary",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-01-20T10:00:00Z",
+    "author_org": "NGA Analysis Division",
+    "report_text": "Multi-spectral imagery confirms continued drought conditions across the Horn of Africa region. Displacement camp footprints have expanded approximately 12% since last reporting period. Water resource mapping indicates limited viable aquifer access points within affected areas.",
+    "region": "Africa"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000004",
+    "title": "Volcanic Activity Alert — Western Pacific",
+    "type": "alert",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-01-22T03:15:00Z",
+    "author_org": "NGA Aeronautical Safety Division",
+    "report_text": "Thermal anomaly detected at a volcanic site in the Western Pacific island chain. Elevation change models suggest minor magma displacement beneath the caldera. Aviation advisory zones have been updated in the affected aeronautical charts.",
+    "region": "Indo-Pacific"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000005",
+    "title": "Port Facility Expansion Assessment — Persian Gulf",
+    "type": "assessment",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-01-25T09:45:00Z",
+    "author_org": "NGA Maritime Safety Division",
+    "report_text": "High-resolution imagery confirms expansion of commercial port facilities along the Persian Gulf coast. New deep-water berths appear designed for large container vessels. Construction timeline is consistent with previously announced economic diversification initiatives.",
+    "region": "Middle East"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000006",
+    "title": "Arctic Ice Shelf Monitoring Summary — Northern Sea Route",
+    "type": "summary",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-01-28T11:00:00Z",
+    "author_org": "NGA Office of Geospatial Intelligence",
+    "report_text": "Seasonal ice shelf measurements along the Northern Sea Route indicate earlier-than-average breakup patterns. Navigable corridor width has increased compared to the same period last year. Commercial shipping transit requests through the route are trending upward.",
+    "region": "Europe"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000007",
+    "title": "Flood Damage Assessment — Central America",
+    "type": "assessment",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-01T07:30:00Z",
+    "author_org": "NGA Analysis Division",
+    "report_text": "Post-storm satellite imagery reveals significant flooding across low-lying agricultural regions of Central America. An estimated 15,000 hectares of cropland show inundation signatures. Road network damage assessment indicates multiple primary transit routes are impassable.",
+    "region": "Americas"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000008",
+    "title": "Airfield Construction Briefing — North Africa",
+    "type": "briefing",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-03T13:00:00Z",
+    "author_org": "NGA Aeronautical Safety Division",
+    "report_text": "Geospatial analysis has identified runway extension work at a civilian airfield in North Africa. The extension appears designed to accommodate larger commercial aircraft. Supporting infrastructure including a new terminal building is under construction.",
+    "region": "Africa"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000009",
+    "title": "Earthquake Impact Summary — Southeast Asia",
+    "type": "summary",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-04T16:00:00Z",
+    "author_org": "NGA Office of Geospatial Intelligence",
+    "report_text": "Change detection analysis following a 6.1 magnitude earthquake in Southeast Asia shows structural damage concentrated in urban areas near the epicenter. Landslide indicators are present in mountainous terrain to the northeast. Critical infrastructure including bridges and highways requires further assessment.",
+    "region": "Indo-Pacific"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000010",
+    "title": "Energy Infrastructure Alert — Eastern Mediterranean",
+    "type": "alert",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-05T05:00:00Z",
+    "author_org": "NGA Source Operations Division",
+    "report_text": "Imagery analysis detected an anomalous thermal signature near an offshore energy platform in the Eastern Mediterranean. Initial assessment suggests a controlled flaring event rather than an unplanned incident. Continued monitoring is recommended pending confirmation.",
+    "region": "Middle East"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000011",
+    "title": "Border Region Activity Briefing — South America",
+    "type": "briefing",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-06T10:30:00Z",
+    "author_org": "NGA Analysis Division",
+    "report_text": "Geospatial monitoring of a South American border region indicates increased vehicle traffic along informal road networks. Pattern analysis suggests seasonal agricultural activity rather than anomalous movement. No changes to permanent infrastructure were observed.",
+    "region": "Americas"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000012",
+    "title": "Coastal Erosion Assessment — West Africa",
+    "type": "assessment",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-07T08:00:00Z",
+    "author_org": "NGA Maritime Safety Division",
+    "report_text": "Multi-temporal shoreline analysis reveals accelerated coastal erosion along a 200km stretch of West African coastline. Several fishing communities show encroachment of tidal zones into previously inhabited areas. Infrastructure at risk includes two regional port facilities.",
+    "region": "Africa"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000013",
+    "title": "Wildfire Progression Alert — Southern Europe",
+    "type": "alert",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-08T02:00:00Z",
+    "author_org": "NGA Office of Geospatial Intelligence",
+    "report_text": "Thermal and near-infrared imagery confirms active wildfire spread across forested areas in Southern Europe. Burn scar analysis estimates approximately 8,000 hectares affected as of the latest collection. Fire progression models suggest continued eastward movement under current wind conditions.",
+    "region": "Europe"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000014",
+    "title": "Urbanization Trend Summary — Gulf States",
+    "type": "summary",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-09T12:00:00Z",
+    "author_org": "NGA Source Operations Division",
+    "report_text": "Longitudinal geospatial analysis of Gulf State metropolitan areas shows continued rapid urban expansion. New residential developments have increased built-up area by an estimated 8% over the past twelve months. Desalination plant construction is keeping pace with projected water demand growth.",
+    "region": "Middle East"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000015",
+    "title": "Typhoon Track Assessment — Western Pacific",
+    "type": "assessment",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-10T06:00:00Z",
+    "author_org": "NGA Aeronautical Safety Division",
+    "report_text": "Post-typhoon damage assessment using synthetic aperture radar indicates widespread structural damage to coastal installations in the Western Pacific. Port facilities show significant debris accumulation. Preliminary runway condition surveys suggest two regional airfields require repair before resuming operations.",
+    "region": "Indo-Pacific"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000016",
+    "title": "Mining Operations Briefing — Central Africa",
+    "type": "briefing",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-10T14:00:00Z",
+    "author_org": "NGA Analysis Division",
+    "report_text": "Satellite imagery reveals expansion of open-pit mining operations in Central Africa. Tailings pond footprints have increased notably since the last assessment cycle. Nearby river systems show elevated sediment signatures consistent with increased runoff from mining activity.",
+    "region": "Africa"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000017",
+    "title": "Railway Network Expansion Summary — South Asia",
+    "type": "summary",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-11T09:00:00Z",
+    "author_org": "NGA Office of Geospatial Intelligence",
+    "report_text": "Geospatial change detection confirms new railway construction linking two major urban centers in South Asia. Approximately 60% of the planned route shows completed track bed preparation. Associated station infrastructure is visible at three intermediate locations along the corridor.",
+    "region": "Indo-Pacific"
+  },
+  {
+    "id": "a1b2c3d4-1111-4000-a000-000000000018",
+    "title": "Reservoir Capacity Alert — Northern Mexico",
+    "type": "alert",
+    "classification": "UNCLASSIFIED",
+    "published_at": "2026-02-12T04:00:00Z",
+    "author_org": "NGA Maritime Safety Division",
+    "report_text": "Water body extent analysis shows critically low reservoir levels across northern Mexico. Current surface area measurements indicate capacity below 25% at multiple major water storage facilities. Agricultural irrigation systems dependent on these reservoirs face imminent supply constraints.",
+    "region": "Americas"
+  }
+]
